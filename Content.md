@@ -1,1 +1,1 @@
-Welcome to the P1-Persona wiki!
+I am an outdoorsy person. I run, mountain climb, and rock climb. I am very laid back and easy going. I love craft beer. I am a designer that prefers to work with vector illustrations doing tshirt graphics.
